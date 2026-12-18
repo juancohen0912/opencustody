@@ -1,0 +1,14 @@
+{
+  "title": "Crude oil LACT unit - NSV uncertainty (synthetic example)",
+  "notes": "Synthetic values for demonstration. Replace with your instrument certificates and lab data.",
+  "template": "meter_nsv",
+  "inputs": {
+    "IV":    {"value": 10250.75, "half_width": 0.005, "distribution": "rectangular", "unit": "bbl", "description": "Indicated volume (totalizer resolution)"},
+    "MF":    {"value": 1.0025, "U": 0.00027, "k": 2, "description": "Meter factor (from proving budget)"},
+    "rho60": {"value": 860.0, "U": 1.0, "k": 2, "unit": "kg/m3", "description": "Density at 60 degF (lab)"},
+    "T":     {"value": 85.3, "U": 0.5, "k": 2, "unit": "degF", "description": "Meter temperature"},
+    "P":     {"value": 125.0, "U": 4.0, "k": 2, "unit": "psig", "description": "Meter pressure"},
+    "SW":    {"value": 0.35, "half_width": 0.05, "distribution": "rectangular", "unit": "%", "description": "Sediment and water (lab)"}
+  },
+  "options": {"commodity": "crude"}
+}

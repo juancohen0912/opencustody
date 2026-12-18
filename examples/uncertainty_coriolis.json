@@ -1,0 +1,10 @@
+{
+  "title": "Coriolis fiscal meter - NSV uncertainty (synthetic example)",
+  "template": "coriolis_nsv",
+  "coriolis": {"mass_kg": 1250000, "accuracy_pct": 0.1, "zero_stability_kgh": 30, "flow_rate_kgh": 90000},
+  "inputs": {
+    "rho60": {"value": 860.0, "u": 0.3, "unit": "kg/m3", "description": "Density at 60 degF"},
+    "SW":    {"value": 0.2, "half_width": 0.05, "distribution": "rectangular", "unit": "%", "description": "Sediment and water"}
+  },
+  "options": {"output_unit": "bbl"}
+}

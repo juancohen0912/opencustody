@@ -1,0 +1,23 @@
+{
+  "title": "Meter factor uncertainty - pipe prover (synthetic example)",
+  "template": "proving_from_runs",
+  "prover": {
+    "base_volume": 10.0, "inside_diameter": 11.938, "wall_thickness": 0.406,
+    "kind": "pipe", "material": "carbon_steel"
+  },
+  "runs": [
+    {"pulses": 9975, "prover_temperature_f": 85.02, "prover_pressure_psig": 120, "meter_temperature_f": 85.3, "meter_pressure_psig": 125},
+    {"pulses": 9976, "prover_temperature_f": 85.05, "prover_pressure_psig": 120, "meter_temperature_f": 85.3, "meter_pressure_psig": 125},
+    {"pulses": 9974, "prover_temperature_f": 84.98, "prover_pressure_psig": 120, "meter_temperature_f": 85.3, "meter_pressure_psig": 125},
+    {"pulses": 9976, "prover_temperature_f": 85.01, "prover_pressure_psig": 120, "meter_temperature_f": 85.3, "meter_pressure_psig": 125},
+    {"pulses": 9975, "prover_temperature_f": 85.00, "prover_pressure_psig": 120, "meter_temperature_f": 85.3, "meter_pressure_psig": 125}
+  ],
+  "options": {
+    "nominal_k_factor": 1000.0,
+    "bpv_expanded": 0.0008, "bpv_k": 2,
+    "density60_kgm3": 860.0, "u_density": 0.5,
+    "u_prover_temperature_f": 0.1, "u_meter_temperature_f": 0.1,
+    "u_prover_pressure_psig": 1.0, "u_meter_pressure_psig": 1.0,
+    "temperature_correlation": 0.5
+  }
+}

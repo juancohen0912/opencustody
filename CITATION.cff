@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "opencustody: open-source custody-transfer calculations for liquid hydrocarbons"
+authors:
+  - family-names: Cohen
+    given-names: Juan
+version: 0.1.0
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/juancohen0912/opencustody"
+keywords:
+  - custody transfer
+  - fiscal metering
+  - measurement uncertainty
+  - meter proving

@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opencustody"
+version = "0.1.0"
+description = "Open-source custody-transfer calculations for liquid hydrocarbons: CTL/CPL, meter proving, tickets and GUM/Monte Carlo uncertainty budgets."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Juan Cohen" }]
+keywords = [
+  "custody transfer", "fiscal metering", "hydrocarbon measurement", "volume correction factor",
+  "CTL", "CPL", "meter proving", "meter factor", "measurement uncertainty", "GUM", "Monte Carlo",
+  "oil and gas", "flow measurement", "metrology"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Manufacturing",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+report = ["matplotlib>=3.7"]
+dev = ["pytest>=7", "matplotlib>=3.7", "ruff>=0.5"]
+docs = ["mkdocs-material>=9"]
+
+[project.scripts]
+opencustody = "opencustody.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/juancohen0912/opencustody"
+Issues = "https://github.com/juancohen0912/opencustody/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+filterwarnings = ["error::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py39"

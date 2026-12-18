@@ -1,0 +1,8 @@
+site_name: opencustody
+repo_url: https://github.com/juancohen0912/opencustody
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Methodology: methodology.md
+  - Validation: validation.md
